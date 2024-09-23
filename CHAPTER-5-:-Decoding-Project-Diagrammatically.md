@@ -1,3 +1,11 @@
+# Setup Plan
+
+![image](https://github.com/user-attachments/assets/71c8849d-bca5-4314-b250-1302f5db876c)
+
+![image](https://github.com/user-attachments/assets/05ef3bf6-e286-4f3a-ae04-6fdb3c288191)
+
+![image](https://github.com/user-attachments/assets/13f790a5-9748-4704-9738-1c626dec381e)
+
 # Data Flow Diagram
 
 ![image](https://github.com/user-attachments/assets/9e5e3400-4f9a-4448-930c-9b53b49b2432)
