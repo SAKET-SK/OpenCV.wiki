@@ -1,4 +1,4 @@
-## Folder structure
+## Folder structure and Files Explained
 The folder entitled R1 contains all the project files which are very necessary for quick demonstration of project we are implementing in our final year. Note that :- this is only 30% of actual project.
 
 ### Frames (Folder)
