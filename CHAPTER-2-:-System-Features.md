@@ -1,3 +1,7 @@
+A brief overview of features implemented in this project.
+
+###
+
 ## 1) Road Anomaly Detection
 
 ![image](https://github.com/user-attachments/assets/585a46c6-41e9-4c3f-8064-c3b701b9faad)
